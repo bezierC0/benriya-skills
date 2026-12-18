@@ -22,6 +22,7 @@ Each skill is a self-contained folder with a `SKILL.md` (instructions + metadata
 | [jp-kaigo](skills/jp-kaigo) | Long-term care without leaving everything to care managers and facility sales: long-term care insurance application and appeals, care plan and benefit-limit checks, cost-reduction schemes, comparing nursing homes and their contracts and deposit refunds, accidents and abuse, care leave and benefits, dementia and guardianship. Answers cite statute text, case law and MHLW/municipal materials. |
 | [jp-kosodate](skills/jp-kosodate) | Child-rearing and education without relying on daycare consultants or cram-school advice: birth benefits, maternity and parental leave and their payments, pregnancy discrimination, daycare admission points and strategy, fees and free childcare, child allowance, school enrollment aid, cram-school costs and contracts, high-school and university tuition support and scholarships. Answers cite statute text, case law and government materials. |
 | [jp-kazoku](skills/jp-kazoku) | Marriage, separation and divorce without a lawyer: spousal support during separation, choosing agreed/mediated/court divorce, custody (including the 2024 joint-custody reform), child support and enforcement, visitation, property division and mortgaged homes, pension splitting, damages, divorce agreements and notarial deeds, domestic-violence protection. Answers cite statute text, case law and court materials. |
+| [jp-souzoku](skills/jp-souzoku) | Inheritance and end-of-life planning without leaning on funeral or estate consultants: what to do after a death and by when, funeral quotes, survivor benefits, heirs and statutory shares, renouncing debts, estate division agreements, forced shares, whether inheritance tax applies, wills, lifetime gifts, guardianship contracts, posthumous-affairs contracts, closing a grave. Answers cite statute text, case law and government materials. |
 | [jp-tenshoku](skills/jp-tenshoku) | Career-change (転職) assistant for the Japanese job market: career inventory, 履歴書 / 職務経歴書 review, job posting evaluation, scout replies, interview prep, salary negotiation, resignation and post-resignation procedures (insurance, pension, tax). |
 | [jp-tenshoku-it](skills/jp-tenshoku-it) | Industry add-on for IT / Web: SIer vs. in-house vs. SES, skill sheets and tech-stack résumés, coding tests and technical interviews, entering IT from another field. |
 | [jp-tenshoku-manufacturing](skills/jp-tenshoku-manufacturing) | Industry add-on for manufacturing: design, production engineering, quality and production control roles, shift work and plant locations, certifications. |
@@ -44,6 +45,7 @@ Chinese-language skills for Chinese people, including Chinese residents in Japan
 | [cn-kaigo](skills/cn-kaigo) | Chinese-language version of jp-kaigo for Chinese residents in Japan: long-term care insurance for foreign residents, bringing elderly parents to Japan, caring for parents in China, Chinese-speaking services, low pensions and public assistance. |
 | [cn-kosodate](skills/cn-kosodate) | Chinese-language version of jp-kosodate for Chinese residents in Japan: residence status, nationality and passport for a child born in Japan, giving birth in China, grandparents visiting, child allowance residence rules, Japanese vs Chinese vs international schools, scholarship eligibility for foreign nationals. |
 | [cn-kazoku](skills/cn-kazoku) | Chinese-language version of jp-kazoku for Chinese residents in Japan: Japan–China marriage registration, governing law when both spouses are Chinese, recognition of a Japanese divorce in China, visa after divorce, child abduction risk (mainland China is not a Hague Convention party), collecting support from a spouse in China. |
+| [cn-souzoku](skills/cn-souzoku) | Chinese-language version of jp-souzoku for Chinese residents in Japan: which country's inheritance law applies (renvoi), returning residence cards, repatriating remains, documents for heirs in China, property in China, inheritance tax scope for foreign residents, cross-border wills. |
 
 ## Repository layout
 
@@ -67,6 +69,7 @@ skills/
     ├── jp-kaigo/
     ├── jp-kosodate/
     ├── jp-kazoku/
+    ├── jp-souzoku/
     ├── cn-gyoseishoshi/
     ├── cn-shihoshoshi/
     ├── cn-sharoshi/
@@ -77,6 +80,7 @@ skills/
     ├── cn-kaigo/
     ├── cn-kosodate/
     ├── cn-kazoku/
+    ├── cn-souzoku/
     ├── jp-tenshoku/                 # general
     │   ├── SKILL.md
     │   └── references/
