@@ -27,6 +27,7 @@ Each skill is a self-contained folder with a `SKILL.md` (instructions + metadata
 | [jp-souzoku](skills/jp-souzoku) | Inheritance and end-of-life planning without leaning on funeral or estate consultants: what to do after a death and by when, funeral quotes, survivor benefits, heirs and statutory shares, renouncing debts, estate division agreements, forced shares, whether inheritance tax applies, wills, lifetime gifts, guardianship contracts, posthumous-affairs contracts, closing a grave. Answers cite statute text, case law and government materials. |
 | [jp-saimu](skills/jp-saimu) | Debt, arrears and getting back on your feet before answering a debt-relief ad: list and plan repayments, interest caps and overpaid interest, collection rules, statute of limitations, loan sharks, payment orders and garnishment, voluntary arrangement vs individual rehabilitation vs bankruptcy, fees and credit records, tax/pension/health-insurance arrears, student loans, public support. Answers cite statute text, case law and government materials. |
 | [jp-kakei](skills/jp-kakei) | Household budgeting and long-term money planning without relying on sales-driven "free consultations": fixed costs, emergency fund, life-plan table, education and housing costs, NISA, iDeCo, checking a product you were offered, investment scams, pension timing, retirement lump sums. No stock picks. Answers cite statute text, case law and government materials. |
+| [jp-keitai](skills/jp-keitai) | Compare Japanese mobile plans across the big carriers, their sub-brands and budget SIMs (MVNOs) on equal terms: a quick table by data volume, two-year totals using only the discounts you really qualify for, network quality, handset "1 yen" offers, roaming, number porting and cancellation. Prices are a dated snapshot that is re-checked against official pages. |
 | [jp-tenshoku](skills/jp-tenshoku) | Career-change (転職) assistant for the Japanese job market: career inventory, 履歴書 / 職務経歴書 review, job posting evaluation, scout replies, interview prep, salary negotiation, resignation and post-resignation procedures (insurance, pension, tax). |
 | [jp-tenshoku-it](skills/jp-tenshoku-it) | Industry add-on for IT / Web: SIer vs. in-house vs. SES, skill sheets and tech-stack résumés, coding tests and technical interviews, entering IT from another field. |
 | [jp-tenshoku-manufacturing](skills/jp-tenshoku-manufacturing) | Industry add-on for manufacturing: design, production engineering, quality and production control roles, shift work and plant locations, certifications. |
@@ -52,6 +53,7 @@ Chinese-language skills for Chinese people, including Chinese residents in Japan
 | [cn-souzoku](skills/cn-souzoku) | Chinese-language version of jp-souzoku for Chinese residents in Japan: which country's inheritance law applies (renvoi), returning residence cards, repatriating remains, documents for heirs in China, property in China, inheritance tax scope for foreign residents, cross-border wills. |
 | [cn-saimu](skills/cn-saimu) | Chinese-language version of jp-saimu for Chinese residents in Japan: how bankruptcy and unpaid taxes affect visa renewal, permanent residency and its revocation, leaving Japan with debts, loans in China, underground banking and selling bank accounts, public assistance for foreign residents. |
 | [cn-kakei](skills/cn-kakei) | Chinese-language version of jp-kakei for Chinese residents in Japan: NISA, iDeCo and brokerage accounts when leaving Japan, pension lump-sum withdrawal vs keeping your pension, legal remittances between Japan and China, reporting assets in China, yen vs yuan, retiring in Japan or China. |
+| [cn-keitai](skills/cn-keitai) | Chinese-language version of jp-keitai for Chinese residents in Japan: signing up with a residence card, handset instalments and remaining visa period, data roaming in China, using a phone bought in China, keeping your number while away, cancelling before leaving Japan. |
 
 ## Repository layout
 
@@ -78,6 +80,7 @@ benriya-skills/
     ├── jp-souzoku/
     ├── jp-saimu/
     ├── jp-kakei/
+    ├── jp-keitai/
     ├── cn-gyoseishoshi/
     ├── cn-shihoshoshi/
     ├── cn-sharoshi/
@@ -91,6 +94,7 @@ benriya-skills/
     ├── cn-souzoku/
     ├── cn-saimu/
     ├── cn-kakei/
+    ├── cn-keitai/
     ├── jp-tenshoku/                 # general
     │   ├── SKILL.md
     │   └── references/

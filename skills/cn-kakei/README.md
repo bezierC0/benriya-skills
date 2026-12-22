@@ -69,6 +69,7 @@ cp -r cn-kakei ~/.claude/skills/
 - 借款・欠缴・地下钱庄：[cn-saimu](../cn-saimu)
 - 税・海外收入：[cn-zeimu](../cn-zeimu)
 - 年金・脱退一时金的手续：[cn-sharoshi](../cn-sharoshi)
+- 手机套餐比较：[cn-keitai](../cn-keitai)
 - 保险：[cn-hoken](../cn-hoken)
 - 住房：[cn-fudosan](../cn-fudosan)
 - 教育费的支援：[cn-kosodate](../cn-kosodate)
