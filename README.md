@@ -1,6 +1,8 @@
-# Skills
+# Benriya Skills
 
 **English** | [简体中文](README.zh-CN.md) | [日本語](README.ja.md)
+
+**Benriya** (便利屋) is the Japanese word for a local shop that will take on almost any job. This is the AI version: whatever comes up in life in Japan, ask here first.
 
 A personal collection of AI agent skills for people living and working across **Japan** and **China**.
 Each skill is a self-contained folder with a `SKILL.md` (instructions + metadata) and optional `references/`, following the [Agent Skills](https://github.com/anthropics/skills) format. They work with Claude (Claude Code, claude.ai, Claude Desktop), and can be adapted to ChatGPT, Gemini and other assistants.
@@ -52,7 +54,7 @@ Chinese-language skills for Chinese people, including Chinese residents in Japan
 ## Repository layout
 
 ```
-skills/
+benriya-skills/
 ├── README.md            # English
 ├── README.zh-CN.md      # 简体中文
 ├── README.ja.md         # 日本語
@@ -103,14 +105,14 @@ Naming convention: `jp-` = skills for life and work in Japan (written in Japanes
 Copy a skill folder into your personal skills directory (or into a project's `.claude/skills/`):
 
 ```bash
-git clone https://github.com/bezierC0/skills.git
-cp -r skills/skills/jp-tenshoku ~/.claude/skills/
+git clone https://github.com/bezierC0/benriya-skills.git
+cp -r benriya-skills/skills/jp-tenshoku ~/.claude/skills/
 ```
 
 On Windows (PowerShell):
 
 ```powershell
-Copy-Item -Recurse skills\skills\jp-tenshoku "$env:USERPROFILE\.claude\skills\"
+Copy-Item -Recurse benriya-skills\skills\jp-tenshoku "$env:USERPROFILE\.claude\skills\"
 ```
 
 ### claude.ai / Claude Desktop

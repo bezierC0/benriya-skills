@@ -1,6 +1,8 @@
-# Skills
+# Benriya Skills
 
 [English](README.md) | **简体中文** | [日本語](README.ja.md)
+
+**Benriya**（便利屋）在日本指什么杂事都能帮忙的店。这里是它的 AI 版：在日本生活遇到什么事，都可以先来问一问。
 
 面向在**日本**和**中国**生活、工作的人的个人 AI Agent Skill 合集。
 每个 skill 是一个独立文件夹，包含 `SKILL.md`（指令 + 元数据）以及可选的 `references/`，遵循 [Agent Skills](https://github.com/anthropics/skills) 格式。可直接用于 Claude（Claude Code、claude.ai、Claude Desktop），也可以改用于 ChatGPT、Gemini 等其他 AI 助手。
@@ -52,7 +54,7 @@
 ## 目录结构
 
 ```
-skills/
+benriya-skills/
 ├── README.md            # English
 ├── README.zh-CN.md      # 简体中文
 ├── README.ja.md         # 日本語
@@ -103,14 +105,14 @@ skills/
 把 skill 文件夹复制到个人 skills 目录（或项目的 `.claude/skills/`）：
 
 ```bash
-git clone https://github.com/bezierC0/skills.git
-cp -r skills/skills/jp-tenshoku ~/.claude/skills/
+git clone https://github.com/bezierC0/benriya-skills.git
+cp -r benriya-skills/skills/jp-tenshoku ~/.claude/skills/
 ```
 
 Windows（PowerShell）：
 
 ```powershell
-Copy-Item -Recurse skills\skills\jp-tenshoku "$env:USERPROFILE\.claude\skills\"
+Copy-Item -Recurse benriya-skills\skills\jp-tenshoku "$env:USERPROFILE\.claude\skills\"
 ```
 
 ### claude.ai / Claude Desktop
