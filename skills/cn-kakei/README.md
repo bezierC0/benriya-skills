@@ -71,6 +71,7 @@ cp -r cn-kakei ~/.claude/skills/
 - 年金・脱退一时金的手续：[cn-sharoshi](../cn-sharoshi)
 - 手机套餐比较：[cn-keitai](../cn-keitai)
 - 电・燃气・宽带比较：[cn-kounetsu](../cn-kounetsu)
+- 医疗费自付：[cn-iryouhi](../cn-iryouhi)
 - 保险：[cn-hoken](../cn-hoken)
 - 住房：[cn-fudosan](../cn-fudosan)
 - 教育费的支援：[cn-kosodate](../cn-kosodate)

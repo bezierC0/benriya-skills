@@ -63,6 +63,7 @@ cp -r jp-kakei ~/.claude/skills/
 - 借金・滞納：[jp-saimu](../jp-saimu)
 - 携帯料金の比較：[jp-keitai](../jp-keitai)
 - 電気・ガス・ネットの比較：[jp-kounetsu](../jp-kounetsu)
+- 医療費の自己負担：[jp-iryouhi](../jp-iryouhi)
 - 保険の見直し：[jp-hoken](../jp-hoken)
 - 税金：[jp-zeimu](../jp-zeimu)
 - 年金の手続き：[jp-sharoshi](../jp-sharoshi)

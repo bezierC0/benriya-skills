@@ -64,6 +64,7 @@ cp -r cn-hoken ~/.claude/skills/
 
 ## 相关 skill
 - 日文版：[jp-hoken](../jp-hoken)
+- 医疗费自付：[cn-iryouhi](../cn-iryouhi)
 - 公的年金・健康保险・劳灾・脱退一时金：[cn-sharoshi](../cn-sharoshi)
 - 保险费控除・保险金的税：[cn-zeimu](../cn-zeimu)
 - 买房・火灾保险・团信：[cn-fudosan](../cn-fudosan)

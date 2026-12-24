@@ -61,6 +61,7 @@ cp -r jp-hoken ~/.claude/skills/
 
 ## 関連スキル
 - 中国語版：[cn-hoken](../cn-hoken)
+- 医療費の自己負担：[jp-iryouhi](../jp-iryouhi)
 - 公的年金・健康保険・労災：[jp-sharoshi](../jp-sharoshi)
 - 保険料控除・保険金の税：[jp-zeimu](../jp-zeimu)
 - 住宅購入・火災保険・団信：[jp-fudosan](../jp-fudosan)

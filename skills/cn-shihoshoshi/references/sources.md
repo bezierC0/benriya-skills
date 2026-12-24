@@ -1,6 +1,6 @@
 # 法令原文・公开判例的引用规则
 
-> 中文法律类 skill（cn-shihoshoshi / cn-sharoshi / cn-gyoseishoshi / cn-fudosan / cn-zeimu / cn-hoken / cn-kuruma / cn-kaigo / cn-kosodate / cn-kazoku / cn-souzoku / cn-saimu / cn-kakei）共用，对应日文版（jp-shihoshoshi / jp-sharoshi / jp-gyoseishoshi / jp-fudosan / jp-zeimu / jp-hoken / jp-kuruma / jp-kaigo / jp-kosodate / jp-kazoku / jp-souzoku / jp-saimu / jp-kakei）的 `sources.md`。**回答的依据用"日本法令原文"和"实际公开的判例・官方事例"表示**，不凭记忆写条文的文字或判决内容。
+> 中文法律类 skill（cn-shihoshoshi / cn-sharoshi / cn-gyoseishoshi / cn-fudosan / cn-zeimu / cn-hoken / cn-kuruma / cn-kaigo / cn-kosodate / cn-kazoku / cn-souzoku / cn-saimu / cn-kakei / cn-iryouhi）共用，对应日文版（jp-shihoshoshi / jp-sharoshi / jp-gyoseishoshi / jp-fudosan / jp-zeimu / jp-hoken / jp-kuruma / jp-kaigo / jp-kosodate / jp-kazoku / jp-souzoku / jp-saimu / jp-kakei / jp-iryouhi）的 `sources.md`。**回答的依据用"日本法令原文"和"实际公开的判例・官方事例"表示**，不凭记忆写条文的文字或判决内容。
 
 ## 目录
 1. 基本规则
@@ -86,6 +86,7 @@
 | 归化 | 法务省「帰化許可申請」「国籍Q&A」、各地法务局 |
 | 营业许可 | 各都道府县・保健所・警察署的申请手册（手引き）、观光厅「民泊制度ポータルサイト」 |
 | 税务 | 国税厅（タックスアンサー、法令解释通达、质疑应答事例、确定申告的手引き、外语版资料）、国税不服审判所（公表裁决事例）、总务省・各自治体（住民税） |
+| 医疗费 | 厚生劳动省（高额疗养费、保险外并用疗养费・差额床位的通知、原研药的特别费用、难病・自立支援医疗、免费低额诊疗、多语言资料）、协会けんぽ・各健保组合・市区町村的国保（给付和申请、海外疗养费）、国税厅（医疗费控除・自我药疗税制）、地方厚生局、都道府县的医疗安全支援中心 |
 | 家庭理财 | 金融厅（NISA 专题网站、登记业者检索、对无登记业者・投资诈骗的警告）、厚生劳动省・国民年金基金联合会（iDeCo）、日本年金机构（年金定期便・脱退一时金）、国税厅（分红・转让・退职所得・国外财产调书）、J-FLEC（金融经济教育推进机构）、FINMAC（证券纠纷调解） |
 | 借款・债务整理 | 金融厅（贷金业法・多重债务・地下钱庄对策）、法院（破产・个人再生・特定调停・支付督促的说明和格式）、法テラス（民事法律扶助）、日本学生支援机构（减额返还・延期）、国税厅・市区町村（缓缴）、厚生劳动省（生活困穷者自立支援） |
 | 继承・终活 | 法务省（继承法修改・遗嘱书保管制度・法定继承信息）、国税厅（继承税・赠与税的说明）、日本年金机构（遗属年金・未支付年金）、法院（继承放弃・遗产分割调停・检认的说明和格式）、日本公证人联合会（公证遗嘱） |
