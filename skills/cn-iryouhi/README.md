@@ -68,3 +68,4 @@ cp -r cn-iryouhi ~/.claude/skills/
 - 介护：[cn-kaigo](../cn-kaigo)
 - 在留资格：[cn-gyoseishoshi](../cn-gyoseishoshi)
 - 家庭收支：[cn-kakei](../cn-kakei)
+- 先省哪一项（省钱体检）：[cn-setsuyaku](../cn-setsuyaku)

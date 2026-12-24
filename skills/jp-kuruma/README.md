@@ -65,3 +65,4 @@ cp -r jp-kuruma ~/.claude/skills/
 - 任意保険・事故の保険金：[jp-hoken](../jp-hoken)
 - 名義変更・車庫証明の代行：[jp-gyoseishoshi](../jp-gyoseishoshi)
 - 交通事故の損害賠償・紛争：[jp-legal-assistant](../jp-legal-assistant)
+- 何から節約するか：[jp-setsuyaku](../jp-setsuyaku)

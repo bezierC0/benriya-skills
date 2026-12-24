@@ -71,3 +71,4 @@ cp -r cn-hojokin ~/.claude/skills/
 - 欠缴・生活重建：[cn-saimu](../cn-saimu)
 - 签证・永住：[cn-gyoseishoshi](../cn-gyoseishoshi)
 - 家庭收支：[cn-kakei](../cn-kakei)
+- 先省哪一项（省钱体检）：[cn-setsuyaku](../cn-setsuyaku)

@@ -66,3 +66,4 @@ cp -r jp-hoken ~/.claude/skills/
 - 保険料控除・保険金の税：[jp-zeimu](../jp-zeimu)
 - 住宅購入・火災保険・団信：[jp-fudosan](../jp-fudosan)
 - 紛争・訴訟：[jp-legal-assistant](../jp-legal-assistant)
+- 何から節約するか：[jp-setsuyaku](../jp-setsuyaku)

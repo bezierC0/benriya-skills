@@ -71,3 +71,4 @@ cp -r jp-kakei ~/.claude/skills/
 - 住宅：[jp-fudosan](../jp-fudosan)
 - 教育費の支援：[jp-kosodate](../jp-kosodate)
 - 相続・贈与：[jp-souzoku](../jp-souzoku)
+- 何から節約するか：[jp-setsuyaku](../jp-setsuyaku)

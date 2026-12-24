@@ -62,3 +62,4 @@ cp -r jp-iryouhi ~/.claude/skills/
 - 出産・子育て：[jp-kosodate](../jp-kosodate)
 - 介護：[jp-kaigo](../jp-kaigo)
 - 家計全体：[jp-kakei](../jp-kakei)
+- 何から節約するか：[jp-setsuyaku](../jp-setsuyaku)

@@ -31,6 +31,7 @@
 | [jp-kounetsu](skills/jp-kounetsu) | 降低每月固定支出：电费・燃气费（城市燃气和 LP 燃气）・家庭宽带。读懂账单，不只看单价，连燃料费调整一起按全年总额比较；LP 燃气与平均价对比；光纤和家用路由器的两年总额、返现陷阱、搬家、上门推销后的取消。价格附调查日期，使用时以官网重新确认。 |
 | [jp-iryouhi](skills/jp-iryouhi) | 用足公共制度减少医疗费：2026 年 8 月调整后的高额疗养费月上限和新设的年上限、2 年内补申请、住院费估算、不用付的差额床位费、原研药和 OTC 类似药的加收、医疗费控除、各种补助、付不起时的办法。不做诊断和治疗判断。附法令原文和官方资料依据。 |
 | [jp-hojokin](skills/jp-hojokin) | 在期限前找到不申请就拿不到的钱：儿童津贴、单亲和残障津贴、生产和育儿休业给付、学费支援、房租补助、职业训练和课程补助、节能装修、结婚补助、2027 年度开始的就业者负担减轻支援金。说明怎么查自己的市区町村、购买前申请、要不要交税、不批准时怎么办、给付金诈骗。面向个人和家庭，不包括企业。 |
+| [jp-setsuyaku](skills/jp-setsuyaku) | **想省钱先用这个。** 贴上每月支出，按第一年能省的金额（扣掉更换费用）、麻烦程度和期限，选出最该先省的 3 项，再转到对应的 skill。没有专门 skill 的订阅、定期购买、银行手续费、循环还款利息、NHK、水费、伙食由它直接处理，也说明哪些不该省。 |
 | [jp-tenshoku](skills/jp-tenshoku) | 日本转职（転職）助手：职业经历盘点、履历书 / 职务经历书修改、招聘信息评估、スカウト回复、面试准备、年薪谈判、离职交涉及离职后手续（健康保险・年金・住民税・雇用保险）。 |
 | [jp-tenshoku-it](skills/jp-tenshoku-it) | 行业补充：IT・Web。SIer／自社开发／SES 的区别、技能表和技术栈简历、编程测试与技术面试、从其他行业转入 IT。 |
 | [jp-tenshoku-manufacturing](skills/jp-tenshoku-manufacturing) | 行业补充：制造业（メーカー）。设计、生产技术、品质、生产管理等岗位，倒班与工厂地点，相关资格。 |
@@ -60,6 +61,7 @@
 | [cn-kounetsu](skills/cn-kounetsu) | jp-kounetsu 的中文版，面向在日中国人：看懂日文账单、刚来日本的开通顺序、打电话用的日语、在留期限和宽带合同、长期回国和离开日本、中国 220V 电器、合租分摊。 |
 | [cn-iryouhi](skills/cn-iryouhi) | jp-iryouhi 的中文版，面向在日中国人：看病流程和日语用语、回国期间看病的海外疗养费、欠保险费和医疗费对在留资格的影响、父母短期来日生病、国内家属能否做被扶养人。 |
 | [cn-hojokin](skills/cn-hojokin) | jp-hojokin 的中文版，面向在日中国人：哪些在留资格能申请、对签证更新和永住的影响、孩子在中国时的处理、高中和大学支援新增的在留资格条件、窗口日语。 |
+| [cn-setsuyaku](skills/cn-setsuyaku) | jp-setsuyaku 的中文版，面向在日中国人：给家里汇款的真实成本、中日两边的重复支出、在留期限和长合同、会影响签证和永住的"省钱"做法、明细日文对照。 |
 
 ## 目录结构
 
@@ -90,6 +92,7 @@ benriya-skills/
     ├── jp-kounetsu/
     ├── jp-iryouhi/
     ├── jp-hojokin/
+    ├── jp-setsuyaku/
     ├── cn-gyoseishoshi/
     ├── cn-shihoshoshi/
     ├── cn-sharoshi/
@@ -107,6 +110,7 @@ benriya-skills/
     ├── cn-kounetsu/
     ├── cn-iryouhi/
     ├── cn-hojokin/
+    ├── cn-setsuyaku/
     ├── jp-tenshoku/                 # 通用（不分行业）
     │   ├── SKILL.md
     │   └── references/

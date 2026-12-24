@@ -69,3 +69,4 @@ cp -r cn-hoken ~/.claude/skills/
 - 保险费控除・保险金的税：[cn-zeimu](../cn-zeimu)
 - 买房・火灾保险・团信：[cn-fudosan](../cn-fudosan)
 - 纠纷・诉讼：[jp-legal-assistant](../jp-legal-assistant)
+- 先省哪一项（省钱体检）：[cn-setsuyaku](../cn-setsuyaku)

@@ -74,3 +74,4 @@ cp -r cn-saimu ~/.claude/skills/
 - 税金：[cn-zeimu](../cn-zeimu)
 - 年金・失业给付：[cn-sharoshi](../cn-sharoshi)
 - 继承的债务：[cn-souzoku](../cn-souzoku)
+- 先省哪一项（省钱体检）：[cn-setsuyaku](../cn-setsuyaku)

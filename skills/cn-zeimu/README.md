@@ -77,3 +77,4 @@ cp -r cn-zeimu ~/.claude/skills/
 - 签证・永住申请：[cn-gyoseishoshi](../cn-gyoseishoshi)
 - 买房・卖房：[cn-fudosan](../cn-fudosan)
 - 继承・登记：[cn-shihoshoshi](../cn-shihoshoshi)
+- 先省哪一项（省钱体检）：[cn-setsuyaku](../cn-setsuyaku)

@@ -78,3 +78,4 @@ cp -r cn-kakei ~/.claude/skills/
 - 教育费的支援：[cn-kosodate](../cn-kosodate)
 - 继承・赠与：[cn-souzoku](../cn-souzoku)
 - 签证・永住：[cn-gyoseishoshi](../cn-gyoseishoshi)
+- 先省哪一项（省钱体检）：[cn-setsuyaku](../cn-setsuyaku)

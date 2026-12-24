@@ -67,3 +67,4 @@ cp -r cn-kuruma ~/.claude/skills/
 - 车险・事故理赔：[cn-hoken](../cn-hoken)
 - 过户・车库证明代办、签证：[cn-gyoseishoshi](../cn-gyoseishoshi)
 - 交通事故赔偿・纠纷：[jp-legal-assistant](../jp-legal-assistant)
+- 先省哪一项（省钱体检）：[cn-setsuyaku](../cn-setsuyaku)

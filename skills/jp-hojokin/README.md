@@ -65,3 +65,4 @@ cp -r jp-hojokin ~/.claude/skills/
 - 税金：[jp-zeimu](../jp-zeimu)
 - 滞納・生活の立て直し：[jp-saimu](../jp-saimu)
 - 家計の見直し：[jp-kakei](../jp-kakei)
+- 何から節約するか：[jp-setsuyaku](../jp-setsuyaku)

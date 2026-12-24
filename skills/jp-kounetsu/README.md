@@ -58,3 +58,4 @@ cp -r jp-kounetsu ~/.claude/skills/
 - 家計全体の見直し：[jp-kakei](../jp-kakei)
 - 賃貸・引っ越し：[jp-fudosan](../jp-fudosan)
 - 滞納：[jp-saimu](../jp-saimu)
+- 何から節約するか：[jp-setsuyaku](../jp-setsuyaku)

@@ -57,3 +57,4 @@ cp -r jp-keitai ~/.claude/skills/
 - 家計全体の見直し：[jp-kakei](../jp-kakei)
 - 端末代の延滞・信用情報：[jp-saimu](../jp-saimu)
 - 契約トラブル：[jp-legal-assistant](../jp-legal-assistant)
+- 何から節約するか：[jp-setsuyaku](../jp-setsuyaku)

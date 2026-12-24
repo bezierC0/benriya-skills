@@ -62,3 +62,4 @@ cp -r cn-keitai ~/.claude/skills/
 - 分期逾期・信用信息：[cn-saimu](../cn-saimu)
 - 在留资格：[cn-gyoseishoshi](../cn-gyoseishoshi)
 - 合同纠纷：[jp-legal-assistant](../jp-legal-assistant)
+- 先省哪一项（省钱体检）：[cn-setsuyaku](../cn-setsuyaku)

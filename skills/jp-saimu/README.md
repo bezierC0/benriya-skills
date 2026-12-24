@@ -70,3 +70,4 @@ cp -r jp-saimu ~/.claude/skills/
 - 年金・失業給付：[jp-sharoshi](../jp-sharoshi)
 - 住宅ローン・任意売却：[jp-fudosan](../jp-fudosan)
 - 相続した借金：[jp-souzoku](../jp-souzoku)
+- 何から節約するか：[jp-setsuyaku](../jp-setsuyaku)

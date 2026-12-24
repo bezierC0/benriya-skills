@@ -31,6 +31,7 @@ Each skill is a self-contained folder with a `SKILL.md` (instructions + metadata
 | [jp-kounetsu](skills/jp-kounetsu) | Lower the monthly bills you keep paying: electricity, gas (city and LP) and home internet. Reads your bill, compares yearly totals including fuel adjustment rather than unit prices alone, checks LP gas against the average, works out two-year fibre and home-router costs, cashback traps, moving, and cancelling after a doorstep sale. Prices are a dated snapshot that is re-checked against official pages. |
 | [jp-iryouhi](skills/jp-iryouhi) | Pay less for medical care by using every public scheme: monthly caps under the August 2026 high-cost medical expense rules and the new yearly cap, unclaimed refunds within two years, hospital stay estimates, private-room fees you need not pay, extra charges on brand-name and OTC-like drugs, medical expense deduction, subsidies, and options when you cannot pay. No diagnosis or treatment advice. Answers cite statute text and government materials. |
 | [jp-hojokin](skills/jp-hojokin) | Find the public money you only get if you apply, before the deadline: child allowance, single-parent and disability allowances, childbirth and childcare leave benefits, school and university support, rent assistance, job training and course subsidies, energy-saving renovation, newlywed support, and the worker support payment starting in FY2027. Covers how to search your municipality, apply-before-you-buy rules, tax treatment, appeals and benefit scams. For individuals and households, not businesses. |
+| [jp-setsuyaku](skills/jp-setsuyaku) | **Start here if you want to spend less.** Paste your monthly spending and it picks the three things to cut first, ranked by first-year savings after switching costs, effort and deadlines, then hands each one to the matching skill. Handles directly what no other skill covers: subscriptions, unwanted recurring orders, bank fees, revolving-credit interest, NHK fees, water and groceries. Also says what not to cut. |
 | [jp-tenshoku](skills/jp-tenshoku) | Career-change (転職) assistant for the Japanese job market: career inventory, 履歴書 / 職務経歴書 review, job posting evaluation, scout replies, interview prep, salary negotiation, resignation and post-resignation procedures (insurance, pension, tax). |
 | [jp-tenshoku-it](skills/jp-tenshoku-it) | Industry add-on for IT / Web: SIer vs. in-house vs. SES, skill sheets and tech-stack résumés, coding tests and technical interviews, entering IT from another field. |
 | [jp-tenshoku-manufacturing](skills/jp-tenshoku-manufacturing) | Industry add-on for manufacturing: design, production engineering, quality and production control roles, shift work and plant locations, certifications. |
@@ -60,6 +61,7 @@ Chinese-language skills for Chinese people, including Chinese residents in Japan
 | [cn-kounetsu](skills/cn-kounetsu) | Chinese-language version of jp-kounetsu for Chinese residents in Japan: reading a Japanese bill, setting up utilities after arrival, phrases for phone calls, broadband contracts and remaining visa period, long trips home and leaving Japan, 220V appliances, shared flats. |
 | [cn-iryouhi](skills/cn-iryouhi) | Chinese-language version of jp-iryouhi for Chinese residents in Japan: how to see a doctor and useful phrases, claiming for treatment during a trip to China, how unpaid insurance premiums and medical bills affect residence status, parents who fall ill on a short visit, dependants living in China. |
 | [cn-hojokin](skills/cn-hojokin) | Chinese-language version of jp-hojokin for Chinese residents in Japan: which residence statuses qualify, effects on visa renewal and permanent residency, children living in China, the residence-status rules added to high school and university support, and phrases for the counter. |
+| [cn-setsuyaku](skills/cn-setsuyaku) | Chinese-language version of jp-setsuyaku for Chinese residents in Japan: the real cost of sending money home, paying twice in Japan and China, long contracts and remaining visa period, savings "tricks" that put a visa or permanent residency at risk, and a glossary for reading Japanese statements. |
 
 ## Repository layout
 
@@ -90,6 +92,7 @@ benriya-skills/
     ├── jp-kounetsu/
     ├── jp-iryouhi/
     ├── jp-hojokin/
+    ├── jp-setsuyaku/
     ├── cn-gyoseishoshi/
     ├── cn-shihoshoshi/
     ├── cn-sharoshi/
@@ -107,6 +110,7 @@ benriya-skills/
     ├── cn-kounetsu/
     ├── cn-iryouhi/
     ├── cn-hojokin/
+    ├── cn-setsuyaku/
     ├── jp-tenshoku/                 # general
     │   ├── SKILL.md
     │   └── references/

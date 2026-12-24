@@ -67,3 +67,4 @@ cp -r cn-fudosan ~/.claude/skills/
 - 登记・结算・少额诉讼：[cn-shihoshoshi](../cn-shihoshoshi)
 - 民泊・营业许可・签证：[cn-gyoseishoshi](../cn-gyoseishoshi)
 - 纠纷・诉讼：[jp-legal-assistant](../jp-legal-assistant)
+- 先省哪一项（省钱体检）：[cn-setsuyaku](../cn-setsuyaku)

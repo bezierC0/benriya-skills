@@ -64,3 +64,4 @@ cp -r jp-fudosan ~/.claude/skills/
 - 登記・決済・少額訴訟：[jp-shihoshoshi](../jp-shihoshoshi)
 - 紛争・訴訟：[jp-legal-assistant](../jp-legal-assistant)
 - 民泊・旅館業の許可：[jp-gyoseishoshi](../jp-gyoseishoshi)
+- 何から節約するか：[jp-setsuyaku](../jp-setsuyaku)

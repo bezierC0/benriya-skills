@@ -63,3 +63,4 @@ cp -r cn-kounetsu ~/.claude/skills/
 - 家庭收支：[cn-kakei](../cn-kakei)
 - 租房・搬家：[cn-fudosan](../cn-fudosan)
 - 欠费：[cn-saimu](../cn-saimu)
+- 先省哪一项（省钱体检）：[cn-setsuyaku](../cn-setsuyaku)
