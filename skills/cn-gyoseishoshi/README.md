@@ -70,6 +70,7 @@ cp -r cn-gyoseishoshi ~/.claude/skills/
 
 ## 相关 skill
 - 日文版：[jp-gyoseishoshi](../jp-gyoseishoshi)
+- 补助金・给付金查找：[cn-hojokin](../cn-hojokin)
 - 公司设立登记・继承登记：[cn-shihoshoshi](../cn-shihoshoshi)
 - 社保・劳务：[cn-sharoshi](../cn-sharoshi)
 - 纠纷・诉讼・强制遣返的争议：[jp-legal-assistant](../jp-legal-assistant)

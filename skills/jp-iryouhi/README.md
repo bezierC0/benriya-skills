@@ -55,6 +55,7 @@ cp -r jp-iryouhi ~/.claude/skills/
 
 ## 関連スキル
 - 中国語版：[cn-iryouhi](../cn-iryouhi)
+- 補助金・給付金さがし：[jp-hojokin](../jp-hojokin)
 - 民間の医療保険：[jp-hoken](../jp-hoken)
 - 確定申告：[jp-zeimu](../jp-zeimu)
 - 傷病手当金・労災：[jp-sharoshi](../jp-sharoshi)

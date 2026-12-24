@@ -62,6 +62,7 @@ cp -r jp-kosodate ~/.claude/skills/
 
 ## 関連スキル
 - 中国語版：[cn-kosodate](../cn-kosodate)
+- 補助金・給付金さがし：[jp-hojokin](../jp-hojokin)
 - 育休・給付・社会保険：[jp-sharoshi](../jp-sharoshi)
 - 医療費控除・扶養控除：[jp-zeimu](../jp-zeimu)
 - 学資保険：[jp-hoken](../jp-hoken)

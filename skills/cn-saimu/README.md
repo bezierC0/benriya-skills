@@ -67,6 +67,7 @@ cp -r cn-saimu ~/.claude/skills/
 
 ## 相关 skill
 - 日文版：[jp-saimu](../jp-saimu)
+- 补助金・给付金查找：[cn-hojokin](../cn-hojokin)
 - 交涉・诉讼：[jp-legal-assistant](../jp-legal-assistant)
 - 签证：[cn-gyoseishoshi](../cn-gyoseishoshi)
 - 支付督促・简易法院：[cn-shihoshoshi](../cn-shihoshoshi)

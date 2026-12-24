@@ -66,6 +66,7 @@ cp -r cn-kakei ~/.claude/skills/
 
 ## 相关 skill
 - 日文版：[jp-kakei](../jp-kakei)
+- 补助金・给付金查找：[cn-hojokin](../cn-hojokin)
 - 借款・欠缴・地下钱庄：[cn-saimu](../cn-saimu)
 - 税・海外收入：[cn-zeimu](../cn-zeimu)
 - 年金・脱退一时金的手续：[cn-sharoshi](../cn-sharoshi)

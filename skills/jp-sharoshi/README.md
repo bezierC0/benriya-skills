@@ -66,4 +66,5 @@ cp -r jp-sharoshi ~/.claude/skills/
 ## 関連スキル
 - 労働審判・訴訟、解雇を争う交渉は [jp-legal-assistant](../jp-legal-assistant)
 - 退職・転職活動の全体は [jp-tenshoku](../jp-tenshoku)
+- 補助金・給付金さがしは [jp-hojokin](../jp-hojokin)
 - 外国人社員の在留資格は [jp-gyoseishoshi](../jp-gyoseishoshi)

@@ -67,6 +67,7 @@ cp -r cn-kosodate ~/.claude/skills/
 
 ## 相关 skill
 - 日文版：[jp-kosodate](../jp-kosodate)
+- 补助金・给付金查找：[cn-hojokin](../cn-hojokin)
 - 孩子和父母的签证：[cn-gyoseishoshi](../cn-gyoseishoshi)
 - 育休・给付・社会保险：[cn-sharoshi](../cn-sharoshi)
 - 医疗费控除・扶养控除：[cn-zeimu](../cn-zeimu)

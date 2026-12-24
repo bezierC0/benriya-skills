@@ -63,6 +63,7 @@ cp -r jp-saimu ~/.claude/skills/
 
 ## 関連スキル
 - 中国語版：[cn-saimu](../cn-saimu)
+- 補助金・給付金さがし：[jp-hojokin](../jp-hojokin)
 - 交渉・訴訟：[jp-legal-assistant](../jp-legal-assistant)
 - 支払督促・簡裁の手続き：[jp-shihoshoshi](../jp-shihoshoshi)
 - 税金：[jp-zeimu](../jp-zeimu)

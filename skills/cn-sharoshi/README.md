@@ -67,6 +67,7 @@ cp -r cn-sharoshi ~/.claude/skills/
 
 ## 相关 skill
 - 日文版：[jp-sharoshi](../jp-sharoshi)
+- 补助金・给付金查找：[cn-hojokin](../cn-hojokin)
 - 签证・永住：[cn-gyoseishoshi](../cn-gyoseishoshi)
 - 登记・继承：[cn-shihoshoshi](../cn-shihoshoshi)
 - 劳动审判・诉讼：[jp-legal-assistant](../jp-legal-assistant)

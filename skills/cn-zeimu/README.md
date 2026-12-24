@@ -71,6 +71,7 @@ cp -r cn-zeimu ~/.claude/skills/
 
 ## 相关 skill
 - 日文版：[jp-zeimu](../jp-zeimu)
+- 补助金・给付金查找：[cn-hojokin](../cn-hojokin)
 - 医疗费自付：[cn-iryouhi](../cn-iryouhi)
 - 社会保险・年金・脱退一时金：[cn-sharoshi](../cn-sharoshi)
 - 签证・永住申请：[cn-gyoseishoshi](../cn-gyoseishoshi)

@@ -60,6 +60,7 @@ cp -r jp-kakei ~/.claude/skills/
 
 ## 関連スキル
 - 中国語版：[cn-kakei](../cn-kakei)
+- 補助金・給付金さがし：[jp-hojokin](../jp-hojokin)
 - 借金・滞納：[jp-saimu](../jp-saimu)
 - 携帯料金の比較：[jp-keitai](../jp-keitai)
 - 電気・ガス・ネットの比較：[jp-kounetsu](../jp-kounetsu)

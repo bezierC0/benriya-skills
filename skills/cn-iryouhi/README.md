@@ -60,6 +60,7 @@ cp -r cn-iryouhi ~/.claude/skills/
 
 ## 相关 skill
 - 日文版：[jp-iryouhi](../jp-iryouhi)
+- 补助金・给付金查找：[cn-hojokin](../cn-hojokin)
 - 商业保险：[cn-hoken](../cn-hoken)
 - 确定申告：[cn-zeimu](../cn-zeimu)
 - 社保・伤病津贴・工伤：[cn-sharoshi](../cn-sharoshi)

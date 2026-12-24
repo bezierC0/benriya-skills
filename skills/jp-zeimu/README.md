@@ -67,6 +67,7 @@ cp -r jp-zeimu ~/.claude/skills/
 
 ## 関連スキル
 - 中国語版：[cn-zeimu](../cn-zeimu)
+- 補助金・給付金さがし：[jp-hojokin](../jp-hojokin)
 - 医療費の自己負担：[jp-iryouhi](../jp-iryouhi)
 - 不動産の購入・売却：[jp-fudosan](../jp-fudosan)
 - 社会保険・年金：[jp-sharoshi](../jp-sharoshi)
