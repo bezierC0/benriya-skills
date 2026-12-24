@@ -57,6 +57,7 @@ cp -r cn-keitai ~/.claude/skills/
 
 ## 相关 skill
 - 日文版：[jp-keitai](../jp-keitai)
+- 宽带・电・燃气：[cn-kounetsu](../cn-kounetsu)
 - 家庭收支：[cn-kakei](../cn-kakei)
 - 分期逾期・信用信息：[cn-saimu](../cn-saimu)
 - 在留资格：[cn-gyoseishoshi](../cn-gyoseishoshi)

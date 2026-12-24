@@ -28,6 +28,7 @@
 | [jp-saimu](skills/jp-saimu) | 借款和欠缴：在被债务整理广告吸引之前，整理借款和还款计划、利息上限和多付利息、催收规制、消灭时效、高利贷、支付督促和扣押、任意整理・个人再生・个人破产的比较、费用和征信、税金・年金・国保的欠缴、奖学金、公共支援。回答引用法律原文、判例和官方资料。 |
 | [jp-kakei](skills/jp-kakei) | 家庭收支和理财：不依赖以推销为目的的"免费咨询"，减少固定费、备用金、人生规划表、教育费和住房、NISA、iDeCo、检查被推荐的产品、投资诈骗、年金领取时间、退职金。不推荐个股。回答引用法律原文、判例和官方资料。 |
 | [jp-keitai](skills/jp-keitai) | 日本手机套餐比较：大手运营商・子品牌・廉价 SIM（MVNO）放在同样条件下，按流量速查，只扣除自己真正能用的折扣算两年总额，网络质量、"一日元手机"、漫游、携号转网和解约。价格附调查日期，使用时以官网重新确认。 |
+| [jp-kounetsu](skills/jp-kounetsu) | 降低每月固定支出：电费・燃气费（城市燃气和 LP 燃气）・家庭宽带。读懂账单，不只看单价，连燃料费调整一起按全年总额比较；LP 燃气与平均价对比；光纤和家用路由器的两年总额、返现陷阱、搬家、上门推销后的取消。价格附调查日期，使用时以官网重新确认。 |
 | [jp-tenshoku](skills/jp-tenshoku) | 日本转职（転職）助手：职业经历盘点、履历书 / 职务经历书修改、招聘信息评估、スカウト回复、面试准备、年薪谈判、离职交涉及离职后手续（健康保险・年金・住民税・雇用保险）。 |
 | [jp-tenshoku-it](skills/jp-tenshoku-it) | 行业补充：IT・Web。SIer／自社开发／SES 的区别、技能表和技术栈简历、编程测试与技术面试、从其他行业转入 IT。 |
 | [jp-tenshoku-manufacturing](skills/jp-tenshoku-manufacturing) | 行业补充：制造业（メーカー）。设计、生产技术、品质、生产管理等岗位，倒班与工厂地点，相关资格。 |
@@ -54,6 +55,7 @@
 | [cn-saimu](skills/cn-saimu) | jp-saimu 的中文版，面向在日中国人：破产和欠税对签证更新・永住申请・永住取消的影响、带着借款回国、中国的网贷、地下钱庄和出卖账户、外国人的生活保护。 |
 | [cn-kakei](skills/cn-kakei) | jp-kakei 的中文版，面向在日中国人：离开日本时 NISA・iDeCo・证券账户的处理、脱退一时金还是保留年金、日中之间的正规汇款、中国资产的申报、日元和人民币的分配、在日本还是回国养老。 |
 | [cn-keitai](skills/cn-keitai) | jp-keitai 的中文版，面向在日中国人：用在留卡签约、手机分期和剩余在留期限、回中国时的流量漫游、从中国带来的手机、长期回国的保号、离开日本前的解约。 |
+| [cn-kounetsu](skills/cn-kounetsu) | jp-kounetsu 的中文版，面向在日中国人：看懂日文账单、刚来日本的开通顺序、打电话用的日语、在留期限和宽带合同、长期回国和离开日本、中国 220V 电器、合租分摊。 |
 
 ## 目录结构
 
@@ -81,6 +83,7 @@ benriya-skills/
     ├── jp-saimu/
     ├── jp-kakei/
     ├── jp-keitai/
+    ├── jp-kounetsu/
     ├── cn-gyoseishoshi/
     ├── cn-shihoshoshi/
     ├── cn-sharoshi/
@@ -95,6 +98,7 @@ benriya-skills/
     ├── cn-saimu/
     ├── cn-kakei/
     ├── cn-keitai/
+    ├── cn-kounetsu/
     ├── jp-tenshoku/                 # 通用（不分行业）
     │   ├── SKILL.md
     │   └── references/

@@ -53,6 +53,7 @@ cp -r jp-keitai ~/.claude/skills/
 
 ## 関連スキル
 - 中国語版：[cn-keitai](../cn-keitai)
+- 光回線・電気・ガス：[jp-kounetsu](../jp-kounetsu)
 - 家計全体の見直し：[jp-kakei](../jp-kakei)
 - 端末代の延滞・信用情報：[jp-saimu](../jp-saimu)
 - 契約トラブル：[jp-legal-assistant](../jp-legal-assistant)
